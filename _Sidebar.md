@@ -1,5 +1,6 @@
 [[Home]]
 
-* FAQ
-  * [[FAQ - Payments]]
-* [[Settings]]
+* Nayuta Core
+  * FAQ
+    * [[FAQ - Payments]]
+  * [[Settings]]
