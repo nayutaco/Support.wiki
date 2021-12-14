@@ -1,3 +1,3 @@
 Nayuta Core support page
 
-[[Settings]]
+[page](https://nayuta.co/core/)
