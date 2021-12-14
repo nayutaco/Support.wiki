@@ -1,0 +1,1 @@
+Nayuta Core support page
