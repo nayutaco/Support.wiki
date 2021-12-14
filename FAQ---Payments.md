@@ -1,4 +1,4 @@
-# FAQ Payments - v0.4.3
+v0.4.3
 
 ## FAILURE_REASON_NO_ROUTE
 
