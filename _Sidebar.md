@@ -2,5 +2,5 @@
 
 * [[Nayuta Core]]
   * FAQ
-    * [[FAQ - Payments]]
+    * [[NayutaCore FAQ Payments]]
   * [[Settings]]
