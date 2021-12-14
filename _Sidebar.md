@@ -3,5 +3,5 @@
 * [[Nayuta Core]]
   * FAQ
     * [Payments](https://github.com/nayutaco/Support/wiki/NayutaCore-FAQ-Payments)
-  * [[NayutaCore Home]]
+  * [Home](https://github.com/nayutaco/Support/wiki/NayutaCore-Home)
   * [Settings](https://github.com/nayutaco/Support/wiki/NayutaCore-Settings)
