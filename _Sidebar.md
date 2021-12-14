@@ -1,4 +1,5 @@
 [[Home]]
 
-* [[FAQ]]
+* FAQ
+  * [[FAQ - Payments]]
 * [[Settings]]
