@@ -1,3 +1,4 @@
+_last edit: v0.4.3_
 
 ## QR scan
 
