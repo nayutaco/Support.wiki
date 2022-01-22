@@ -20,3 +20,9 @@ The use of the channel backup file is **not to restore the channel** itself, but
 
 The Lightning Network channel information is managed by both sides of the node, and if you force the channel to close with outdated information, it will be treated as a violation and you risk losing all your balance.  
 Nayuta Core uses LND’s [Static Channel Backup(SCB)](https://github.com/lightningnetwork/lnd/blob/master/docs/recovery.md#off-chain-recovery) to create backup files, and if this is used on Nayuta Core without channel information, the node that is the channel peer will force close([ref](https://github.com/lightning/bolts/blob/master/02-peer-protocol.md#message-retransmission)).  
+
+## I have the passphrase saved, but no channel backup file. If the other node force close, will the channel balance be returned in Bitcoin?
+
+No.  
+You will need your wallet data because your balance will be transferred to the anchor script address and then you will get it back([ref](https://github.com/lightning/bolts/blob/master/03-transactions.md#to_local_anchor-and-to_remote_anchor-output-option_anchors)).  
+Your channel balance will be lost.
