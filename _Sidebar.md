@@ -9,5 +9,5 @@
   * [Settings](https://github.com/nayutaco/Support/wiki/NayutaCore-Settings)
 * [Pizza Day 2022](https://github.com/nayutaco/Support/wiki/PizzaDay2022---Home)
   * [Feature](https://github.com/nayutaco/Support/wiki/PizzaDay2022-Feature)
-  * [[PizzaDay2022 Usage]]
+  * [Usage](https://github.com/nayutaco/Support/wiki/PizzaDay2022-Usage)
   * [[PizzaDay2022 FAQ]]
