@@ -10,4 +10,4 @@
 * [Pizza Day 2022](https://github.com/nayutaco/Support/wiki/PizzaDay2022---Home)
   * [Feature](https://github.com/nayutaco/Support/wiki/PizzaDay2022-Feature)
   * [Usage](https://github.com/nayutaco/Support/wiki/PizzaDay2022-Usage)
-  * [[PizzaDay2022 FAQ]]
+  * [FAQ](https://github.com/nayutaco/Support/wiki/PizzaDay2022-FAQ)
