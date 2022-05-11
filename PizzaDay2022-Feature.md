@@ -11,3 +11,5 @@
     * Submarine Swapと呼んでいます。
   * ウォレットアプリが Lightning受金しないと LSP が Bitcoinを受け取ることができない特殊な Bitcoinアドレスを作り、そこに送金したトランザクションが承認されるとチャネルの作成および Lightning受金が行われます。
   * 2,001 sats 以上の送金を行うと、LSP が手数料として 2,000 sats を差し引いた額でチャネルを作ります。
+
+![pizza](https://user-images.githubusercontent.com/27330059/167787101-7a737c67-bf2c-44fd-a5b5-366301be93dc.png)
