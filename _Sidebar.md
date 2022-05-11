@@ -8,6 +8,6 @@
   * [Home](https://github.com/nayutaco/Support/wiki/NayutaCore-Home)
   * [Settings](https://github.com/nayutaco/Support/wiki/NayutaCore-Settings)
 * [PizzaDay2022](https://github.com/nayutaco/Support/wiki/PizzaDay2022-Home)
-  * [Feature](https://github.com/nayutaco/Support/wiki/PizzaDay2022-Feature)
-  * [Usage](https://github.com/nayutaco/Support/wiki/PizzaDay2022-Usage)
+  * [特徴](https://github.com/nayutaco/Support/wiki/PizzaDay2022-Feature)
+  * [使い方](https://github.com/nayutaco/Support/wiki/PizzaDay2022-Usage)
   * [FAQ](https://github.com/nayutaco/Support/wiki/PizzaDay2022-FAQ)
