@@ -4,4 +4,4 @@
 * [使い方](https://github.com/nayutaco/Support/wiki/PizzaDay2022-Usage)
 * [FAQ](https://github.com/nayutaco/Support/wiki/PizzaDay2022-FAQ)
 
-![pizza](https://user-images.githubusercontent.com/27330059/167787101-7a737c67-bf2c-44fd-a5b5-366301be93dc.png)
+![ピザ](https://user-images.githubusercontent.com/27330059/167794642-b8605ff0-e42d-4413-bd52-bb45c7596141.png)
