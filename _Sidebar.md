@@ -7,3 +7,4 @@
     * [Backup/Restore](https://github.com/nayutaco/Support/wiki/NayutaCore-FAQ-Backup-Restore)
   * [Home](https://github.com/nayutaco/Support/wiki/NayutaCore-Home)
   * [Settings](https://github.com/nayutaco/Support/wiki/NayutaCore-Settings)
+* [[Pizza Day 2022]]
