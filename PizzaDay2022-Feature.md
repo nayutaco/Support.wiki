@@ -8,5 +8,5 @@
   * チャネルが存在しない、あるいは送金できるチャネルがない場合に 2,001 sats 以上を受け取る請求書を作成して Lightning受金した場合、LSPが手数料として 2,000 sats を差し引いたチャネルを作ります。
 * Bitcoinを使ってLightningチャネルを作ることができます！
   * On-The-Fly Channel Creation は Lightning受金によってチャネルを作りますが、Bitcoinを送金することでチャネルを作ることもできます。
+    * Submarine Swapと呼んでいます。
   * ウォレットアプリが Lightning受金しないと LSP が Bitcoinを受け取ることができない特殊な Bitcoinアドレスを作り、そこに送金したトランザクションが承認されるとチャネルの作成および Lightning受金が行われます。
-  * Submarine Swapと呼んでいます。
