@@ -16,6 +16,14 @@ Nayutaサポート support@nayuta.co まで email を送って下さい(アプ�
 
 所持されている残高を別の Lightningウォレットに送金してください。
 
+### なぜアプリをインストールするのに申請がいるのですか？
+
+今回は Google Play の[内部テスト](https://support.google.com/googleplay/android-developer/answer/9845334?hl=ja)という分類でアプリをアップしており、内部アプリを利用するには Google Play にインストールする Android端末のメールアドレスを登録する必要があるためです。  
+またバックアップファイルを Googleドライブに保存するために Google Drive API を使用しており、これもテスト版を使っているためメールアドレスを登録します。  
+アプリの期限後にメンテナンスが不要となった時点で登録を削除する予定です。
+
+## アプリの設定について
+
 ### 言語設定の切り替えはどのように行いますか？
 
 Home画面左上の`≡`ボタンを押下し、`Detail Settings(詳細設定)` → `Language(言語設定)`の順で設定。
