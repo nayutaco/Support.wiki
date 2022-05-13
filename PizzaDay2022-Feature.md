@@ -2,6 +2,8 @@
 
 * Lightningチャネルの管理が簡単に！
   * Nayuta社が運用する [Lightningサービスプロバイダ(LSP)](https://medium.com/breez-technology/introducing-lightning-service-providers-fe9fb1665d5f)を使うことにより、[ノンカストディアルウォレット](https://coinpost.jp/?post_type=glossary&p=268418)でありながらもチャネルの管理が簡単になりました。
+  * [NayutaHub02](https://1ml.com/node/0243fa3ac60cf98f345208be6a0457188fcf69cc04d0abad46b94f9e5ce10e6a39)とチャネルを作成します。
+    * `0243fa3ac60cf98f345208be6a0457188fcf69cc04d0abad46b94f9e5ce10e6a39@35.73.133.45:9735`
 
 ![image](https://user-images.githubusercontent.com/27330059/168252071-f057d558-7fea-41ff-973e-2b5151dcf9e8.png)
 
