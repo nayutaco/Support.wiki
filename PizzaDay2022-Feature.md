@@ -1,7 +1,7 @@
 # 特徴
 
 * Lightningチャネルの管理が簡単に！
-  * Nayuta社が運用する Lightningサービスプロバイダ(LSP)を使うことにより、[ノンカストディアルウォレット](https://coinpost.jp/?post_type=glossary&p=268418)でありながらもチャネルの管理が簡単になりました。
+  * Nayuta社が運用する [Lightningサービスプロバイダ(LSP)](https://medium.com/breez-technology/introducing-lightning-service-providers-fe9fb1665d5f)を使うことにより、[ノンカストディアルウォレット](https://coinpost.jp/?post_type=glossary&p=268418)でありながらもチャネルの管理が簡単になりました。
 * 即座(on-the-fly)にチャネルを作って使うことができます！
   * 通常のLightningチャネルはオープンを初めてトランザクションが承認されるまで使用することができませんが、今回はすぐに使えるようになります。
     * On-The-Fly Channel Creationと呼んでいます。
