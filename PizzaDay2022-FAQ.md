@@ -27,3 +27,20 @@ Nayutaサポート support@nayuta.co まで email を送って下さい(アプ�
 ### 言語設定の切り替えはどのように行いますか？
 
 Home画面左上の`≡`ボタンを押下し、`Detail Settings(詳細設定)` → `Language(言語設定)`の順で設定。
+
+## LSPについて
+
+### LSPとはなんですか？
+
+Lightning Service Providerの略で、インターネットに対するISP(Internet Service Provider)のような役割になります。
+
+### LSPはどのようなことができますか？
+
+今回のPizzaアプリでは以下の機能を提供します。
+
+* Lightning送金によってチャネルをオープンする on-the-fly channel creation機能
+* BTC送金によってチャネルをオープンする Submarine Swap機能
+
+### LSPを使うことでLightningネットワークでの送金をBitcoin送金に変換することはできますか？
+
+できません。
