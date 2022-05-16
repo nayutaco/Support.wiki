@@ -48,3 +48,28 @@ Lightning Service Providerの略で、インターネットに対するISP(Inter
 ### LSPを使うことでLightningネットワークでの送金をBitcoin送金に変換することはできますか？
 
 できません。
+
+## Submarine Swapについて
+
+### Submarine Swapとは何ですか？
+
+当wallet では、Bitcoinと引き換えに Lightning Networkのチャネルを開設して Lightning Networkで使用できる残高を得ることを指します。
+
+### どのようにして Bitcoinを送金するのですか？
+
+Lightning Networkの受け取りボタンをタップすると Bitcoin で受け取るボタンが表示されるのでタップして下さい。  
+そうすると Bitcoinアドレスが表示されるので、そのアドレスに対して 2,001 sats～ 200,000 sats の範囲で Bitcoinを送金して下さい。  
+送金したトランザクションがブロックチェーン上で承認されたとアプリが判断すると Submarine Swap が開始されて手数料を引いた額を受け取ります。
+
+### Swap というからには「交換」なのですか？
+
+はい。ただ Bitcoin と Lightning の交換ではなく、当wallet が最終的に Lightning を受け取る請求書と、受け取った証明書(のようなもの)を交換に使っています。  
+  
+まず、Swap にしようする Bitcoin アドレスは通常のアドレスではなく、処理をしないと受け取ることができないスクリプト形式になっています。  
+そのアドレスに送金された Bitcoinを使いたい場合、以下のどちらかの処理が必要になります。
+
+* 当wallet が発行した請求書に対する受け取り証明書(preimageといいます)を使って LSPが署名を行う
+* 一定期間経過後、当wallet が署名を行う
+
+正常に Swap するのは 1番目のパターンで、当wallet が Lightning を受け取って証明書を受け取ると、それによって LSP が Bitcoin を受け取る処理を行います。  
+もし何らかの理由で LSP が Swap の処理をしなかった場合は、当wallet が一定期間後に自分で Bitcoinを受けとる処理を行います(払い戻しが発生するのはこのパターンです)。
