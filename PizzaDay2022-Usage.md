@@ -1,6 +1,8 @@
 # 使い方
 
 - [チャネル開設](#チャネル開設)
+  - [on-the-fly](#on-the-fly)
+  - [Submarine Swap](#submarine-swap)
 - [Lightningによる送受金](#Lightningによる送受金)
 - [Bitcoinの払い戻し](#Bitcoinの払い戻し)
 - [バックアップ](#バックアップ)
@@ -10,16 +12,20 @@
 ### チャネル開設
   * インストール直後はチャネルがないため、送受金が出来ない状態です。そのためまずはチャネル開設を行う必要があります。
   * チャネル開設は以下の2つの方法があります。
-    1. on-the-fly
-        * Home画面の`Receive(受取)`を押下し、`Amount(金額)`を入力しinvoiceを作成する。その後、作成されたinvoiceに対して別walletにてLightning送金を行う。
-        * 送金額は2,001 sats以上 200,000 sats以下にすること。その範囲外の値は作成時にエラーになります。
-        * on-the-flyの手数料として2,000 satsがかかるため、例えば3,000 satsでinvoiceを作成してチャネルを開設した場合、開設されたチャネルにて当walletから送金可能となる額は1,000 satsになります。(受金可能額は20,000 satsとなります。)  
-        ![image](https://user-images.githubusercontent.com/27330059/168270575-36c4fa72-1c5f-46ec-8257-91a354a1e773.png)
-    1. Submarine Swap
-        * Home画面の`Receive(受取)`を押下し、`Receive via Bitcoin address(Bitcoinアドレスで受け取る)`を押下し、Swap用のBitcoinアドレスを作成する。その後、作成されたアドレスに対して、別walletにてBitcoin送金を行います(Swapアドレスは**1回だけ**使用できます)。
-        * 送金額は2,001 sats以上 200,000 sats以下にすること。範囲外の額での送金ではチャネル開設は行われず、送金されたBitcoinはブロックチェーン上で数回承認された後で当walletから払い戻しメニューを使って別の Bitcoinウォレットに送金することができます。
-        * Swapの手数料として2,000 satsがかかるため、例えば3,000 satsを送金してチャネルを開設した場合、開設されたチャネルにて当walletから送金可能となる額は1,000 satsになります。(受金可能額は20,000 satsとなります。)  
-        ![image](https://user-images.githubusercontent.com/27330059/168271859-d14026bd-fd5b-4bf1-ae80-d6bb1c7aef6b.png)
+
+#### on-the-fly
+
+* Home画面の`Receive(受取)`を押下し、`Amount(金額)`を入力しinvoiceを作成する。その後、作成されたinvoiceに対して別walletにてLightning送金を行う。
+* 送金額は2,001 sats以上 200,000 sats以下にすること。その範囲外の値は作成時にエラーになります。
+* on-the-flyの手数料として2,000 satsがかかるため、例えば3,000 satsでinvoiceを作成してチャネルを開設した場合、開設されたチャネルにて当walletから送金可能となる額は1,000 satsになります。(受金可能額は20,000 satsとなります。)  
+![image](https://user-images.githubusercontent.com/27330059/168270575-36c4fa72-1c5f-46ec-8257-91a354a1e773.png)
+
+#### Submarine Swap
+
+* Home画面の`Receive(受取)`を押下し、`Receive via Bitcoin address(Bitcoinアドレスで受け取る)`を押下し、Swap用のBitcoinアドレスを作成する。その後、作成されたアドレスに対して、別walletにてBitcoin送金を行います(Swapアドレスは**1回だけ**使用できます)。
+* 送金額は2,001 sats以上 200,000 sats以下にすること。範囲外の額での送金ではチャネル開設は行われず、送金されたBitcoinはブロックチェーン上で数回承認された後で当walletから払い戻しメニューを使って別の Bitcoinウォレットに送金することができます。
+* Swapの手数料として2,000 satsがかかるため、例えば3,000 satsを送金してチャネルを開設した場合、開設されたチャネルにて当walletから送金可能となる額は1,000 satsになります。(受金可能額は20,000 satsとなります。)  
+![image](https://user-images.githubusercontent.com/27330059/168271859-d14026bd-fd5b-4bf1-ae80-d6bb1c7aef6b.png)
 
 ----
 
