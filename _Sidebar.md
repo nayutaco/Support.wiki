@@ -11,3 +11,4 @@
   * [特徴](https://github.com/nayutaco/Support/wiki/PizzaDay2022-Feature)
   * [使い方](https://github.com/nayutaco/Support/wiki/PizzaDay2022-Usage)
   * [FAQ](https://github.com/nayutaco/Support/wiki/PizzaDay2022-FAQ)
+  * [既知の不具合](https://github.com/nayutaco/Support/wiki/PizzaDay2022-Known-Bugs)
