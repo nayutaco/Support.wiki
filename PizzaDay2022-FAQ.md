@@ -26,11 +26,15 @@ Nayutaサポート support@nayuta.co まで email を送って下さい(アプ�
 
 アプリの開発コードネームです。
 
+----
+
 ## アプリの設定について
 
 ### 言語設定の切り替えはどのように行いますか？
 
 Home画面左上の`≡`ボタンを押下し、`Detail Settings(詳細設定)` → `Language(言語設定)`の順で設定。
+
+----
 
 ## LSPについて
 
@@ -48,6 +52,8 @@ Lightning Service Providerの略で、インターネットに対するISP(Inter
 ### LSPを使うことでLightningネットワークでの送金をBitcoin送金に変換することはできますか？
 
 できません。
+
+----
 
 ## Submarine Swapについて
 
