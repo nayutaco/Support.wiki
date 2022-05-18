@@ -21,6 +21,8 @@
         * Swapの手数料として2,000 satsがかかるため、例えば3,000 satsを送金してチャネルを開設した場合、開設されたチャネルにて当walletから送金可能となる額は1,000 satsになります。(受金可能額は20,000 satsとなります。)  
         ![image](https://user-images.githubusercontent.com/27330059/168271859-d14026bd-fd5b-4bf1-ae80-d6bb1c7aef6b.png)
 
+----
+
 ### Lightningによる送受金
   * 送金
     * Home画面の`Send(送金)`を押下し、invoiceのQRを読み込む、もしくは共有されたinvoiceの文字列を`Paste(貼り付け)`ボタンから読み込むことで送金確認画面が表示されます。
