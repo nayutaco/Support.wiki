@@ -12,4 +12,4 @@
   * [使い方](https://github.com/nayutaco/Support/wiki/PizzaDay2022-Usage)
   * [FAQ](https://github.com/nayutaco/Support/wiki/PizzaDay2022-FAQ)
   * [既知の不具合](https://github.com/nayutaco/Support/wiki/PizzaDay2022-Known-Bugs)
-  * [リリースノート](https://github.com/nayutaco/Support/wiki/PizzaDay2022-ReleaseNode)
+  * [リリースノート](https://github.com/nayutaco/Support/wiki/PizzaDay2022-ReleaseNote)
