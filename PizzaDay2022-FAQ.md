@@ -28,6 +28,17 @@ Nayutaサポート support@nayuta.co まで email を送って下さい(アプ�
 
 ----
 
+## アプリの起動について
+
+### 免責条項の画面のまま次に進みません
+
+NayutaCore が裏で動いている、あるいは終了させたのに Androidが終了させ切っていない可能性があります。  
+もし NayutaCore を起動していたことがある場合、NayutaCore と Pizzaアプリを両方とも強制停止させた後、Pizzaアプリだけを起動させてください。
+
+[アプリの強制終了](https://github.com/nayutaco/Support/wiki/PizzaDay2022-QuitApp)
+
+----
+
 ## アプリの設定について
 
 ### 何の設定ができますか？
