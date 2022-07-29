@@ -1,0 +1,1 @@
+Nayuta Wallet 2022
