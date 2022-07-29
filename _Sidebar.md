@@ -1,5 +1,7 @@
 [[Home]]
 
+* [Nayuta Wallet](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022)
+
 * [[Nayuta Core]]
   * [Release Note](https://github.com/nayutaco/Support/wiki/Nayuta-Core-Release-Note)
   * FAQ
