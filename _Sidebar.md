@@ -1,7 +1,7 @@
 [[Home]]
 
 * [Nayuta Wallet](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022)
- * [Release Note](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Release-Note)
+  * [Release Note](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Release-Note)
 
 * [[Nayuta Core]]
   * [Release Note](https://github.com/nayutaco/Support/wiki/Nayuta-Core-Release-Note)
