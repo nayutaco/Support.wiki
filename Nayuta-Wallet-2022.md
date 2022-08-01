@@ -17,7 +17,7 @@ You can open a channel by transferring Lightning or Bitcoin from another wallet,
 
 ![image](https://user-images.githubusercontent.com/27330059/182097250-16da6a9f-6596-47e5-8ac6-48b7186b4357.png)
 
-### Non castodial wallet
+### Non-custodial wallet
 
 Nayuta Wallet is a non-custodial wallet.  
 You can get your Bitcoin balance back by saving your passphrase and channel backup file.
