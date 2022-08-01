@@ -2,6 +2,8 @@
 
 * [Nayuta Wallet](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022)
   * [Release Note](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Release-Note)
+  * [Channel Open](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Channel-Open)
+  * [Backup/Restore](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Backup-Restore)
 
 * [[Nayuta Core]]
   * [Release Note](https://github.com/nayutaco/Support/wiki/Nayuta-Core-Release-Note)
