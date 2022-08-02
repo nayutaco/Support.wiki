@@ -1,6 +1,7 @@
 # How to start Nayuta Wallet
 
-The Lightning Wallet requires a Lightning Channels.   
+The Lightning Wallet requires a Lightning Channels. 
+  
 There are two ways to open channel.  
 Either method will cost 2,000 sats in fees.
 
