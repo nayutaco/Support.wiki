@@ -1,4 +1,4 @@
-# How to start Nayuta Wallet
+# How to start
 
 The Lightning Wallet requires a Lightning Channels. 
   
