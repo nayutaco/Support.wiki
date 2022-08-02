@@ -1,3 +1,5 @@
+# How to start Nayuta Wallet
+
 There are two ways to open channel.  
 Either method will cost 2,000 sats in fees.
 
