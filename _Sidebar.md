@@ -4,7 +4,7 @@
   * [Release Note](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Release-Note)
   * [Limitation](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Limitation)
   * [How to start / Channel Open](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Channel-Open)
-  * [Backup/Restore](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Backup-Restore)
+  * [Backup/Restore](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Backup-and-Restore)
 
 * [[Nayuta Core]]
   * [Release Note](https://github.com/nayutaco/Support/wiki/Nayuta-Core-Release-Note)
