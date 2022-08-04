@@ -1,6 +1,11 @@
-# First channel creation
+# Usage
+
+## First channel creation
 
 Here is an example of creating a channel with a local balance of 3,000 sats.
+
+* [via Lightning wallet](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Channel-Open-usage#example-1--from-lightning-wallet)
+* [via Bitcoin wallet](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Channel-Open-usage#example-2--from-bitcoin-wallet)
 
 ## Example 1 : from Lightning wallet
 
