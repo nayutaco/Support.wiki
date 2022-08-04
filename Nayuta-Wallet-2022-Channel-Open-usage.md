@@ -1,4 +1,4 @@
-## Example
+## Usage
 
 Here is an example of creating a channel with a local balance of 3,000 sats.
 
