@@ -1,14 +1,14 @@
-## First channel creation
+# First channel creation
 
 Here is an example of creating a channel with a local balance of 3,000 sats.
 
-### Example 1 : from Lightning wallet
+## Example 1 : from Lightning wallet
 
 If you have a separate Lightning wallet, making a Lignting invoice in Nayuta Wallet and transferring from that wallet would result in smaller fees.
 
 ![image](https://user-images.githubusercontent.com/27330059/182763607-3397dad7-a2de-4828-a485-aa5591a029b1.png)
 
-### Example 2 : from Bitcoin wallet
+## Example 2 : from Bitcoin wallet
 
 You can also make Lightning channel by Bitcoin transfer.  
 However, it takes longer for Bitcoin transactions to be confirmed, and the fees are generally higher than for Lightning transfers.
