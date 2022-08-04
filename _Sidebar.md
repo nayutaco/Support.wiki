@@ -4,6 +4,9 @@
   * [Release Note](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Release-Note)
   * [Limitation](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Limitation)
   * [How to start / Channel Open](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Channel-Open)
+    * Example of first Lightning channel creation
+      * [via Lightning wallet](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Channel-Open#example-1--you-have-another-lightning-wallet)
+      * [via Bitcoin wallet](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Channel-Open#example-2--you-have-a-bitcoin-wallet)
   * [Backup/Restore](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Backup-and-Restore)
 
 * [[Nayuta Core]]
