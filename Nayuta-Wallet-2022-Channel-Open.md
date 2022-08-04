@@ -3,7 +3,7 @@
 The Lightning Wallet requires a Lightning Channels. 
   
 There are two ways to open channel.  
-Either method will cost 2,000 sats in fees.
+Either method will cost 2,000 sats in fees. For example, if you request 5,000 sats when there are no channels, your balance will be 3,000 sats after the channels are created.
 
 ![image](https://user-images.githubusercontent.com/27330059/182124464-ddedbf68-d5d3-44cf-86d0-06cb4817526b.png)
 
