@@ -13,6 +13,13 @@ It is displayed when the wallet is created for the first time, but can also be v
 
 ![image](https://user-images.githubusercontent.com/27330059/182774255-4f94a2ef-3480-49ec-8839-58274230cdd8.png)
 
+### Channel backup
+
+Data on Lightning channel.  
+Unlike what the name suggests, this data is not used to restore the channel, but to close the channel and recover your balance in Bitcoin.
+
+[LND technical document](https://github.com/lightningnetwork/lnd/blob/master/docs/recovery.md#off-chain-recovery)
+
 ## Restore
 
 l
