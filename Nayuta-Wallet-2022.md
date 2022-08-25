@@ -24,3 +24,5 @@ Nayuta Wallet is a non-custodial wallet.
 You can get your Bitcoin balance back by saving your passphrase and channel backup file.
 
 ![image](https://user-images.githubusercontent.com/27330059/182121837-773fa704-af24-48c7-bb44-21936a1992fb.png)
+
+⚠ Since the LN specification requires that the Lightning node periodically monitor the Blockchain to keep the channel secure, this app should also be periodically activated. You can also register Watchtower in the settings to monitor it externally.
