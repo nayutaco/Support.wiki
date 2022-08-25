@@ -9,6 +9,7 @@
       * [via Lightning wallet](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Channel-Open-usage#example-1--from-lightning-wallet)
       * [via Bitcoin wallet](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Channel-Open-usage#example-2--from-bitcoin-wallet)
   * [Backup/Restore](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Backup-and-Restore)
+  * [Safety](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Safety)
 
 * [[Nayuta Core]]
   * [Release Note](https://github.com/nayutaco/Support/wiki/Nayuta-Core-Release-Note)
