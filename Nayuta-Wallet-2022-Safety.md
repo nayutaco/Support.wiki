@@ -18,7 +18,7 @@ However, since deploying a revoked commitment transaction is a violation of the 
 ### for safety
 
 If you have a channel, activate the Nayuta Wallet periodically. By doing so, you can keep your channel secure without trusting the channel peer.  
-In v0.1.0, it should be activated within approximately every 28 days(mainnet 4,032 blocks).  
+In v0.1.0, it should be activated within approximately every Bitcoin mainnet 4,032 block time(≒ 28 days).  
   
 Watchtower server
 
