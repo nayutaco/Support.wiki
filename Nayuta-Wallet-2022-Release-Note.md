@@ -2,7 +2,7 @@
 
 * First release
 
-## v0.1.0-rc3(closing test)(preparing)
+## v0.1.0-rc3(closing test)
 
 * Security: Prohibit screenshot setting
 * Backup: Enable backup to Google Drive
