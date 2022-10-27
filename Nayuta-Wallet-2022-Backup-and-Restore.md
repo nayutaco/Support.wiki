@@ -15,11 +15,9 @@ It is displayed when the wallet is created for the first time, but can also be v
 
 ### Channel backup
 
-Data on Lightning channel.  
-Unlike what the name suggests, this data is not used to restore the channel, but to close the channel and recover your balance in Bitcoin.
+Lightning Channel backups are linked to a passphrase.
+
+* You cannot use Lightning Channel backup data from a wallet with a different passphrase.
+* Restoring from a Lightning Channel Backup will restore the channel balance in Bitcoin, but will close the Lightning Channel.
 
 [LND technical document](https://github.com/lightningnetwork/lnd/blob/master/docs/recovery.md#off-chain-recovery)
-
-## Restore
-
-l
