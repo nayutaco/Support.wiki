@@ -1,5 +1,5 @@
-Nayuta Wallet is non-custodical wallet.  
-Therefore, you must have your own backup of your wallet.  
+Nayuta Wallet create keys in app database.  
+You must have your own backup of your wallet.  
 If you lose access to your wallet without a backup, there is no way to get your balance back.
 
 ## Backup
