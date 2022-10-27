@@ -2,7 +2,7 @@
 
 * First release
 
-## v0.1.0-rc3(closing test)
+## v0.1.0-rc3(closed test)
 
 * Security: Prohibit screenshot setting
 * Backup: Enable backup to Google Drive
@@ -11,10 +11,10 @@
 * Detail Settings: [Rescan wallet](https://github.com/lightningnetwork/lnd/blob/master/docs/recovery.md#forced-in-place-rescan)
 * Watch channel closing after LND stopped
 
-## v0.1.0-rc2(closing test)
+## v0.1.0-rc2(closed test)
 
 * update [LND v0.15.2-beta](https://github.com/lightningnetwork/lnd/blob/master/docs/release-notes/release-notes-0.15.2.md)
 
-## v0.1.0-rc1(closing test)
+## v0.1.0-rc1(closed test)
 
 * Closing Test begin
