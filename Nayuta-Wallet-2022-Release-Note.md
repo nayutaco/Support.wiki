@@ -17,4 +17,4 @@
 
 ## v0.1.0-rc1(closed test)
 
-* Closing Test begin
+* Begin closed test
