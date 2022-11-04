@@ -1,3 +1,11 @@
+## v0.1.2
+
+* Check for updates from Google Play when launching the application
+
+## v0.1.1
+
+* update LND: v0.15.4-beta
+
 ## v0.1.0
 
 * First release
