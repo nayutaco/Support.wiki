@@ -1,3 +1,12 @@
+## v0.1.3
+
+* Add "Lapps" menu
+  * Apps that will be supported are [Lightning Crush](https://play.google.com/store/apps/details?id=com.hanseikai.LightningCrush) and [SaruTobi](https://play.google.com/store/apps/details?id=com.mandelduck.sarutobilightning).
+  * Both apps will be supported from versions updated after November 2022.
+* Change history export format to CSV
+* Some fix
+  * Fail transfer for on-the-fly channel creation from Phoenix
+
 ## v0.1.2
 
 * Check for updates from Google Play when launching the application
