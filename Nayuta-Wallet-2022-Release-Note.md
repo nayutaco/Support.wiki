@@ -5,7 +5,7 @@
   * Both apps will be supported from versions updated after November 2022.
 * Change history export format to CSV
 * Some fix
-  * Fail transfer for on-the-fly channel creation from Phoenix
+  * Fail transfer for on-the-fly channel creation invoice from Phoenix/Eclair
 
 ## v0.1.2
 
