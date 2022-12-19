@@ -1,3 +1,7 @@
+## v0.1.4(preparing)
+
+* Small improvements
+
 ## v0.1.3
 
 * Add menu: "Lapps"
