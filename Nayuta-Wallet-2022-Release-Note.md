@@ -1,4 +1,4 @@
-## v0.1.4(preparing)
+## v0.1.4
 
 * Small improvements
 
