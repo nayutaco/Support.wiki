@@ -7,6 +7,7 @@
     * There were cases where route creation failed during the process.
 * After re-creating payment relay route, send the failed information to the server if the transfer ultimately fails
   - ![image](https://user-images.githubusercontent.com/27330059/217190249-8dfa8292-67e6-47f5-b0cd-dadb3bc58559.png)
+  - [detail](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Payment-Receive#create-payment-route-by-lsp)
 
 ## v0.1.4
 
