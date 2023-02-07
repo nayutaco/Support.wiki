@@ -1,4 +1,4 @@
-## v0.1.5(preparing)
+## v0.1.5
 
 * Bug fix
   * Invoice creation sometimes fails due to lack of route_hints.
