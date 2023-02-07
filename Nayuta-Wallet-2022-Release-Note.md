@@ -13,6 +13,9 @@
 
 * Small improvements
 
+<details>
+<summary>Older releases</summary>
+
 ## v0.1.3
 
 * Add menu: "Lapps"
@@ -50,3 +53,5 @@
 ### v0.1.0-rc1(closed test)
 
 * Begin closed test
+
+</details>
