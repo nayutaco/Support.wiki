@@ -6,6 +6,7 @@
     * [Blog: Introduction of Nayuta Wallet (December 2022) — Part 2](https://medium.com/nayuta-en/introduction-of-nayuta-wallet-december-2022-part-2-8bc2cea22ca2)
     * There were cases where route creation failed during the process.
 * After re-creating payment relay route, send the failed information to the server if the transfer ultimately fails
+  - ![image](https://user-images.githubusercontent.com/27330059/217190249-8dfa8292-67e6-47f5-b0cd-dadb3bc58559.png)
 
 ## v0.1.4
 
