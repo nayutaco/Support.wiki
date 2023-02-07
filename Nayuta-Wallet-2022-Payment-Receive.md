@@ -9,11 +9,19 @@ Nayuta Wallet can transfer with Lightning Network.
 
 ![image](https://user-images.githubusercontent.com/27330059/217146459-f5c51515-535f-4394-b23a-8ae1aae00e26.png)
 
+### Create payment route by LSP
+
+In the Lightning Network, the source node creates a payment route to the destination node and initiates the transfer.  
+Normally, it uses the route information collected by its own Lightning Node, so in some cases, it may not be able to create a payment route due to insufficient information.
+
+
+Nayuta Wallet can send invoice information to the LSP server to create a payment route to the LSP.  
+Before sending the invoice information, a dialog box will be displayed, so if you do not want to send the information, tap "Cancel" button to cancel the transmission error.
 
 ![image](https://user-images.githubusercontent.com/27330059/217190249-8dfa8292-67e6-47f5-b0cd-dadb3bc58559.png)
 
 
-### request log
+#### request log
 
 * SHA256 destination `node_id`
 * length of `route_hints`
@@ -26,7 +34,7 @@ time="2023-02-06T06:11:44Z" level=debug msg="  ignore pairs[0] from=4608598f52b7
 time="2023-02-06T06:11:44Z" level=debug msg="  ignore pairs[1] from=297521da91b4a792513898349e17ad4ea3bbd1ade3ba44e24de58c4fe985ad92, to=bfedfc994100c097b9e32bacfb8b1f9deeb065ab5c0391a73972ecbe7c25e3e2"
 ```
 
-### error log
+#### error log
 
 * SHA256 destination `node_id`
 * retry count
