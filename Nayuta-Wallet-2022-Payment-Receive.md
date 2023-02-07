@@ -9,10 +9,16 @@ Nayuta Wallet can transfer with Lightning Network.
 
 ![image](https://user-images.githubusercontent.com/27330059/217146459-f5c51515-535f-4394-b23a-8ae1aae00e26.png)
 
-log
+request log
 
 ```
-time="2023-02-07T05:53:16Z" level=debug msg="`QueryRoutes`: destination=bc9d7616e4b0339126dc01785e8eb29720fa657470d384e5ca7b4fb63f5d5048, route_hints_num=2, cltv_expiry=72"
+time="2023-02-06T06:11:44Z" level=debug msg="`QueryRoutes`: destination=0a1d3c782e8521a286a598c0dd10f02e7affe9252f19f4b6c7ae2091d28de1f0, route_hints_num=0, cltv_expiry=40"
+```
+
+### error log
+
+```
+time="2023-02-06T06:11:49Z" level=info msg="REPORT: category=QueryRoutes, level=1, message=FAIL: hashed_destination=2f420f9c902df19ed4b8d18eeb4e97549b0e2977d3d684b4d1fc85fb86901208, errPairs=10, last_reason=FAILURE_REASON_NO_ROUTE"
 ```
 
 ## Receive
