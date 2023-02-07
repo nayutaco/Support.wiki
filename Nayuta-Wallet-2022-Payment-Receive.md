@@ -9,6 +9,10 @@ Nayuta Wallet can transfer with Lightning Network.
 
 ![image](https://user-images.githubusercontent.com/27330059/217146459-f5c51515-535f-4394-b23a-8ae1aae00e26.png)
 
+
+![image](https://user-images.githubusercontent.com/27330059/217190249-8dfa8292-67e6-47f5-b0cd-dadb3bc58559.png)
+
+
 ### request log
 
 * SHA256 destination `node_id`
