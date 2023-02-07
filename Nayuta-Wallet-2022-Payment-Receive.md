@@ -20,6 +20,7 @@ Before sending the invoice information, a dialog box will be displayed, so if yo
 
 ![image](https://user-images.githubusercontent.com/27330059/217190249-8dfa8292-67e6-47f5-b0cd-dadb3bc58559.png)
 
+Send some information to the LSP server to create a payment route, but do not log any identifiable information.
 
 #### request log
 
