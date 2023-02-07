@@ -1,3 +1,12 @@
+## v0.1.5(preparing)
+
+* Bug fix
+  * Invoice creation sometimes fails due to lack of route_hints.
+  * Fix re-creating payment relay route API
+    * [Blog: Introduction of Nayuta Wallet (December 2022) — Part 2](https://medium.com/nayuta-en/introduction-of-nayuta-wallet-december-2022-part-2-8bc2cea22ca2)
+    * There were cases where route creation failed during the process.
+* After re-creating payment relay route, send the failed information to the server if the transfer ultimately fails
+
 ## v0.1.4
 
 * Small improvements
