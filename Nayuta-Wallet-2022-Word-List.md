@@ -6,7 +6,7 @@ https://github.com/lightningnetwork/lnd/blob/cac8da819ff96769326b4d9b7648bf59a10
 
 #### memo
 
-NayutaWallet checks input words that contain spaces.
+NayutaWallet checks input words that contain spaces.  
 Remove any spaces from the input word.
 
 ### Word List
