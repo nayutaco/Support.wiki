@@ -1,4 +1,4 @@
-## v0.1.6(under development)
+## v0.1.6
 
 * Support lightning invoice intent(e.g. Amethyst)
   * format: `lightning:lnbc....`
