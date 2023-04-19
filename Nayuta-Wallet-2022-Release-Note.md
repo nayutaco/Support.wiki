@@ -2,7 +2,7 @@
 
 * SEND: Support no amount invoice sending
   - ![image](https://user-images.githubusercontent.com/27330059/232950552-9aa7859c-a5e1-4db8-9749-754278cddaea.png)
-  - The same applies to invoice intent from another app [movie](https://user-images.githubusercontent.com/27330059/232957038-9de7e329-76a8-4b83-820f-e41e02026258.mp4)
+  - The same applies to invoice intent from another app ([sample movie](https://user-images.githubusercontent.com/27330059/232957038-9de7e329-76a8-4b83-820f-e41e02026258.mp4))
 * SEND: Do not display the route creation dialog by LSP
 * Bug fixes
 
