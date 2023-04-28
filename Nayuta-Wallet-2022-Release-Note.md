@@ -1,4 +1,4 @@
-## v0.1.7 (under construction)
+## v0.1.7
 
 * SEND: Support no amount invoice sending
   - ![image](https://user-images.githubusercontent.com/27330059/232950552-9aa7859c-a5e1-4db8-9749-754278cddaea.png)
