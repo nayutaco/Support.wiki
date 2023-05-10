@@ -1,3 +1,8 @@
+## v0.1.8 (under development)
+
+* Application icon updated.
+* Lapps: some applications added.
+
 ## v0.1.7
 
 * SEND: Support no amount invoice sending
