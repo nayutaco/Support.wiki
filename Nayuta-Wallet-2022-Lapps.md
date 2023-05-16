@@ -1,11 +1,11 @@
 # Lapps
 
 Nayuta Wallet can be connected to Lapps.  
-The current version(v0.1.4) supports [Lightning Crush](https://play.google.com/store/apps/details?id=com.hanseikai.LightningCrush) and [SaruTobi](https://play.google.com/store/apps/details?id=com.mandelduck.sarutobilightning).
+The current version(v0.1.8) supports [Lightning Crush](https://play.google.com/store/apps/details?id=com.hanseikai.LightningCrush), [SaruTobi](https://play.google.com/store/apps/details?id=com.mandelduck.sarutobilightning), THNDR games and other apps that are compatible with LNURL withdrawals.
 
-**Note**: You must have a receive capacity to receive coins. To check how much your wallet can receive Bitcoin, long press the yellow card.
+**Note**: You must have a receive capacity to receive Bitcoin. To check how much your wallet can receive Bitcoin, long press the yellow card.
 
-## How to link
+## How to connect the apps and Nayuta Wallet
 
 ![image](https://user-images.githubusercontent.com/27330059/209605770-b949b319-6491-45e2-a6bc-630a625fa354.png)
 
@@ -21,3 +21,11 @@ game version: >= 1.9.4
 game version: >= 2.02
 
 ![image](https://user-images.githubusercontent.com/27330059/209607132-27b68183-55f6-49d5-a1eb-516e4c44b48c.png)
+
+
+### THNDR games
+Please install Nayuta Wallet on devices that have THNDR games installed.
+THNDR games show Nayuta Wallet as one of the options for cash-out your Bitcoin.
+
+![thndr-nayuta](https://github.com/nayutaco/Support/assets/16045487/9d035221-6f5c-4541-974e-e5c02143dac2)
+
