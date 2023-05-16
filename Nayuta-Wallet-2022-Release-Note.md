@@ -1,7 +1,7 @@
-## v0.1.8 (under development)
+## v0.1.8
 
 * Application icon updated.
-* Lapps: some applications added.
+* Lapps: [THNDR games](https://www.thndr.games/) applications added
 
 ## v0.1.7
 
