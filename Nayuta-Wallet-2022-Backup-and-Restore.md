@@ -7,7 +7,8 @@ If you lose access to your wallet without a backup, there is no way to get your 
 ### Passphrase
 
 The most important data.  
-Be sure to back up your data as it contains not only Bitcoin but also Lightning data.
+Be sure to back up your data as it contains not only Bitcoin but also Lightning data.  
+**※ Please back up your passphrase!**
 
 It is displayed when the wallet is created for the first time, but can also be viewed from the menu.
 
@@ -30,4 +31,24 @@ For the first time, you will need to give permission to access Google Drive.
 
 ![image](https://user-images.githubusercontent.com/27330059/198261064-9757e0e8-efc7-401d-9834-b5c4810eca9d.png)
 
+### Manual Backup / Recovery
 
+You can backup to local storage manually.  
+
+![image](https://github.com/nayutaco/Support/assets/27330059/8eeb5eba-b6a8-4e9b-a2ff-37c4a70f491c)
+
+#### Backup
+
+Tap Manual Backup to specify the folder where the files will be stored.
+
+* application.backup
+* channel.backup
+
+※NOTE: Please back up your passphrase! These files are used after wallet restoration by passphrase.
+
+#### Recovery
+
+The wallet must be restored by passphrase.  
+After restoring the wallet, place "Manual: Channel balance recovery" and "Manual: App data recovery and restart".  
+
+* If the passphrase and channel.backup do not match, the process fails.
