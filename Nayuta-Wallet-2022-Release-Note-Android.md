@@ -13,6 +13,9 @@
 * SEND: Do not display the route creation dialog by LSP
 * Bug fixes
 
+<details>
+<summary>Older releases</summary>
+
 ## v0.1.6
 
 * Support lightning invoice intent(e.g. Amethyst)
@@ -33,9 +36,6 @@
 ## v0.1.4
 
 * Small improvements
-
-<details>
-<summary>Older releases</summary>
 
 ## v0.1.3
 
