@@ -5,6 +5,9 @@
 * Application icon updated.
 * Lapps: [THNDR](https://www.thndr.games/) games added
 
+<details>
+<summary>Older releases</summary>
+
 ## v0.1.7
 
 * SEND: Support no amount invoice sending
@@ -12,9 +15,6 @@
   - The same applies to invoice intent from another app ([sample movie](https://user-images.githubusercontent.com/27330059/232957038-9de7e329-76a8-4b83-820f-e41e02026258.mp4))
 * SEND: Do not display the route creation dialog by LSP
 * Bug fixes
-
-<details>
-<summary>Older releases</summary>
 
 ## v0.1.6
 
