@@ -1,4 +1,4 @@
-Nayuta Wallet create keys in app database.  
+Nayuta Wallet creates keys in the app database.  
 You must have your own backup of your wallet.  
 If you lose access to your wallet without a backup, there is no way to get your balance back.
 
@@ -7,7 +7,7 @@ If you lose access to your wallet without a backup, there is no way to get your 
 ### Passphrase
 
 The most important data.  
-Be sure to back up your data as it contains not only Bitcoin but also Lightning data.  
+Please be sure to back up your data because it contains not only Bitcoin but also Lightning data.  
 **※ Please back up your passphrase!**
 
 It is displayed when the wallet is created for the first time, but can also be viewed from the menu.
@@ -27,7 +27,7 @@ Lightning Channel backups are linked to a passphrase.
 
 When backup to Google Drive is enabled, the backup is automatically made to the application folder in the user's Google account.
 
-For the first time, you will need to give permission to access Google Drive.
+For the first time, you must give permission to access Google Drive.
 
 ![image](https://user-images.githubusercontent.com/27330059/198261064-9757e0e8-efc7-401d-9834-b5c4810eca9d.png)
 
@@ -44,11 +44,12 @@ Tap Manual Backup to specify the folder where the files will be stored.
 * application.backup
 * channel.backup
 
-※NOTE: Please back up your passphrase! These files are used after wallet restoration by passphrase.
+※NOTE: Please back up your passphrase! These files are used after wallet restoration by the passphrase.
 
 #### Recovery
 
-The wallet must be restored by passphrase.  
+The wallet must be restored by the passphrase.  
 After restoring the wallet, place "Manual: Channel balance recovery" and "Manual: App data recovery and restart".  
 
-* If the passphrase and channel.backup do not match, the process fails.
+* If the passphrase and "channel.backup" do not match, the process fails.
+
