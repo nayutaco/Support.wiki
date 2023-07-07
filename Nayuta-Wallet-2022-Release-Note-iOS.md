@@ -1,3 +1,5 @@
 # Release Note (iOS)
 
-Preparing TestFlight...
+## TestFlight v0.x.x
+
+
