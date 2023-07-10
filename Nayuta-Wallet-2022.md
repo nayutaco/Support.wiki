@@ -34,6 +34,8 @@ You can open a channel by transferring Lightning or Bitcoin from another wallet,
 
 ![image](https://user-images.githubusercontent.com/27330059/182097250-16da6a9f-6596-47e5-8ac6-48b7186b4357.png)
 
+#### Note
+
 ⚠ Since the LN specification requires that the Lightning node periodically monitor the Blockchain to keep the channel secure, this app should also be periodically activated(4,032 blocks ≒ 28 days. Recommend earlier). You can also register Watchtower in the settings to monitor it externally.  
 
 [> Details](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Safety)
