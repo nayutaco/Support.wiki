@@ -23,7 +23,7 @@
 * [Limitation](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Limitation)
 * [Channel Open](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Channel-Open)
 * [Usage](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Channel-Open-usage)
-* [Backup/Restore](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Backup-Restore)
+* [Backup/Restore](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Backup-and-Restore)
 
 ## Feature
 
