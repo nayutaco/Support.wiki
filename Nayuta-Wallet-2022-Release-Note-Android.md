@@ -1,5 +1,9 @@
 # Release Note (Android)
 
+## v0.1.9
+
+* Lapps: Add "Coin Climber"
+
 ## v0.1.8
 
 * Application icon updated.
