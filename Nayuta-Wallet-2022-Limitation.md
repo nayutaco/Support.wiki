@@ -8,5 +8,11 @@
 
 # iOS
 
-## vx.x.x～
+## v0.1.0～
 
+The following features are not yet implemented compared to the Android v0.1.9.
+
+* Auto backup
+* Lapps and linking with other apps
+* Prohibit screenshots
+* Notifications that have not been activated for a long period of time
