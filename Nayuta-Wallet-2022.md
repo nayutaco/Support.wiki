@@ -6,6 +6,10 @@
 
 <a href="https://play.google.com/store/apps/details?id=com.nayuta.core2"><img src="https://user-images.githubusercontent.com/27330059/236669993-aeadd25c-3d3e-491f-afdc-ac826b35f3af.png" width="192px"></a>
 
+* iOS: TestFlight
+
+[Closed tester registration form](https://docs.google.com/forms/d/e/1FAIpQLSdU2Nwyc4-IzyFpUrtRm72qk3Rm9KpJl72ssNsLMI_DID-Ycg/viewform)
+
 ## Community
 
 <a href="https://t.me/joinchat/RLA7bZwys9GI9-o_"><img src="https://user-images.githubusercontent.com/27330059/236670825-0d650635-63ac-4e19-b33f-75cb167537a5.png" width="48px"></a>
