@@ -8,7 +8,7 @@
 
 ### iOS: TestFlight
 
-[Closed tester registration form](https://docs.google.com/forms/d/e/1FAIpQLSdU2Nwyc4-IzyFpUrtRm72qk3Rm9KpJl72ssNsLMI_DID-Ycg/viewform)
+[TestFlight Invitation request form](https://docs.google.com/forms/d/e/1FAIpQLSdU2Nwyc4-IzyFpUrtRm72qk3Rm9KpJl72ssNsLMI_DID-Ycg/viewform)
 
 ## Community
 
