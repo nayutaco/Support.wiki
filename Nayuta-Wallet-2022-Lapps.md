@@ -32,7 +32,7 @@ The current version supports [Coin Climber](https://play.google.com/store/apps/d
 
 THNDR games and other apps that are compatible with LNURL withdrawals.
 
-### THNDR games(Android/)
+### THNDR games(Android)
 
 Please install Nayuta Wallet on devices that have THNDR games installed.
 THNDR games show Nayuta Wallet as one of the options for cash-out your Bitcoin.
