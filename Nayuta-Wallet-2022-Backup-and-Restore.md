@@ -23,10 +23,11 @@ Lightning Channel backups are linked to a passphrase.
 
 [LND technical document](https://github.com/lightningnetwork/lnd/blob/master/docs/recovery.md#off-chain-recovery)
 
-#### Backup to Google Drive (only Android)
+#### Auto Backup
 
-When backup to Google Drive is enabled, the backup is automatically made to the application folder in the user's Google account.
+##### Google Drive (Android)
 
+When backup to Google Drive is enabled, the backup is automatically made to the application folder in the user's Google account.  
 For the first time, you must give permission to access Google Drive.
 
 ![image](https://user-images.githubusercontent.com/27330059/198261064-9757e0e8-efc7-401d-9834-b5c4810eca9d.png)
