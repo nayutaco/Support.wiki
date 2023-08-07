@@ -2,7 +2,7 @@
 
 ## v0.1.9
 
-* Lapps: Add "Coin Climber"
+* Lapps: Add "[Coin Climber](https://play.google.com/store/apps/details?id=com.nayuta.coinclimber)"
 
 ## v0.1.8
 
