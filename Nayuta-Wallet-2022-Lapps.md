@@ -2,8 +2,8 @@
 
 Nayuta Wallet can be connected to Lapps.  
 
-* Realtime Payment
-* LNURL withdraw
+* [Realtime Payment](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Lapps#realtime-payment)
+* [LNURL withdraw](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Lapps#lnurl-withdraw)
 
 ## Realtime Payment
 
