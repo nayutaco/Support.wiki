@@ -1,12 +1,12 @@
 # Payment
 
-NayutaWallet supports payments by LN invoice (LNURL-payRequest is being supported).
+NayutaWallet supports payments by [BOLT11](https://github.com/lightning/bolts/blob/master/11-payment-encoding.md) invoice.
 
 ## via QR code
 
 Scan the invoice QR code with a camera.
 
-![image](https://github.com/nayutaco/Support/assets/27330059/7e60693b-d923-4c07-93e3-554554543e28)
+![image](https://github.com/nayutaco/Support/assets/27330059/23ed2051-2d72-4c9b-aa2b-95264a16d612)
 
 ## via Clipboard
 
