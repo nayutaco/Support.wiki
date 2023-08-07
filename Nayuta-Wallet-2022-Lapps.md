@@ -37,5 +37,4 @@ THNDR games and other apps that are compatible with LNURL withdrawals.
 Please install Nayuta Wallet on devices that have THNDR games installed.
 THNDR games show Nayuta Wallet as one of the options for cash-out your Bitcoin.
 
-![thndr-nayuta](https://github.com/nayutaco/Support/assets/16045487/9d035221-6f5c-4541-974e-e5c02143dac2)
-
+![thndr-nayuta](https://github.com/nayutaco/Support/assets/27330059/423a1fb4-a03e-44dd-9871-ac0be5e1aba7)
