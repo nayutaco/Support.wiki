@@ -1,5 +1,11 @@
 # Release Note (iOS)
 
+## v1.0.0 (under development)
+
+* Support lightning invoice from another app (e.g. Damus)
+  * format: `lightning:lnbc....`
+* iCloud Auto Backup
+
 ## TestFlight v0.1.0
 
 * Closed test start.
