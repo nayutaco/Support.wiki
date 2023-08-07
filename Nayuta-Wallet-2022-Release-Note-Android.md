@@ -1,5 +1,10 @@
 # Release Note (Android)
 
+## v0.1.10
+
+* Fix the bug in a certain case LNURL withdraw fails.
+* Fix the bug at max fee rate setting modal.
+
 ## v0.1.9
 
 * Lapps: Add "[Coin Climber](https://play.google.com/store/apps/details?id=com.nayuta.coinclimber)"
