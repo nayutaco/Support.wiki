@@ -7,7 +7,7 @@ Nayuta Wallet can be connected to Lapps.
 
 ## Realtime Payment
 
-Android only.
+Android only.  
 The current version supports [Coin Climber](https://play.google.com/store/apps/details?id=com.nayuta.coinclimber), [Lightning Crush](https://play.google.com/store/apps/details?id=com.hanseikai.LightningCrush), [SaruTobi](https://play.google.com/store/apps/details?id=com.mandelduck.sarutobilightning).
 
 **Note**: You must have a receive capacity to receive Bitcoin. To check how much your wallet can receive Bitcoin, long press the yellow card.
