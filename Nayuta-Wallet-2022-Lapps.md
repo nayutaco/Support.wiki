@@ -5,8 +5,9 @@ Nayuta Wallet can be connected to Lapps.
 * Realtime Payment
 * LNURL withdraw
 
-## Realtime Payment(Android)
+## Realtime Payment
 
+Android only.
 The current version supports [Lightning Crush](https://play.google.com/store/apps/details?id=com.hanseikai.LightningCrush), [SaruTobi](https://play.google.com/store/apps/details?id=com.mandelduck.sarutobilightning).
 
 **Note**: You must have a receive capacity to receive Bitcoin. To check how much your wallet can receive Bitcoin, long press the yellow card.
