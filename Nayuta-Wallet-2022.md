@@ -8,7 +8,7 @@
 
 ### iOS: App Store
 
-[App Store](https://apps.apple.com/jp/app/nayuta-wallet/id6449242331)
+　<a href="https://apps.apple.com/jp/app/nayuta-wallet/id6449242331"><img src="https://github.com/nayutaco/Support/assets/27330059/94551ec4-1345-459f-98a8-3ad22bb351a4" width="160px"></a>
 
 ## Community
 
