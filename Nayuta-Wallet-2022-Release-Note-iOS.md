@@ -1,6 +1,6 @@
 # Release Note (iOS)
 
-## v1.0.0 (under development)
+## v1.0.0
 
 * Support lightning invoice from another app (e.g. Damus)
   * format: `lightning:lnbc....`
