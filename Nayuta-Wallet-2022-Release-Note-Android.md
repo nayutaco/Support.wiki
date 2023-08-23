@@ -1,5 +1,9 @@
 # Release Note (Android)
 
+## v0.2.0
+
+* Support for LNURL Pay QR code payments
+
 ## v0.1.10
 
 * Fix the bug in a certain case LNURL withdraw fails.
