@@ -1,5 +1,9 @@
 # Release Note (iOS)
 
+## v1.0.1
+
+* Bugfixes
+
 ## v1.0.0
 
 * Support lightning invoice from another app (e.g. Damus)
