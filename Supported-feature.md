@@ -11,4 +11,3 @@
 - No manual channel creation. JIT channel open on receive.
 - Withdrawal from THNDR's games
 - Withdrawal from supported [LApps](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Lapps)
-- Receive via LNURL withdrawal. Only supports Android intent, not a QR code. 
