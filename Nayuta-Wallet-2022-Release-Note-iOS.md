@@ -1,5 +1,10 @@
 # Release Note (iOS)
 
+## v1.1.0
+
+* Added Lapps screen
+* Enable to use LNURL Pay
+
 ## v1.0.1
 
 * Bugfixes
