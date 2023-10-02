@@ -1,5 +1,9 @@
 # Release Note (Android)
 
+## v0.2.1
+
+* Fix the bug about scanning the QR code of LNURL Pay 
+
 ## v0.2.0
 
 * Support for LNURL Pay QR code payments
