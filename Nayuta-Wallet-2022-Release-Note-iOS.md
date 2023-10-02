@@ -1,5 +1,9 @@
 # Release Note (iOS)
 
+## v1.1.1
+
+* Fix the bug about scanning LNURL Pay QR code
+
 ## v1.1.0
 
 * Added Lapps screen
