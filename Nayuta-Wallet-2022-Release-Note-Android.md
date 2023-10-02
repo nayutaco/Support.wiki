@@ -2,7 +2,7 @@
 
 ## v0.2.1
 
-* Fix the bug about scanning the QR code of LNURL Pay 
+* Fix the bug about scanning LNURL Pay QR code
 
 ## v0.2.0
 
