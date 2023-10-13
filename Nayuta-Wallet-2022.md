@@ -1,4 +1,4 @@
-**Nayuta Wallet** is the Lightning wallet.
+**Nayuta Wallet** is a Bitcoin Lightning Network compatible wallet.
 
 ## Download
 
