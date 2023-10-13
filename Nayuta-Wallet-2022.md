@@ -14,7 +14,7 @@
 
 ### Email
 
-[support-wallet@nayuta.co](mailto:support-wallet@nayuta.co)
+[support-wallet@nayuta.co](<mailto:support-wallet@nayuta.co>)
 
 ### Community
 
