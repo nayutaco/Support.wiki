@@ -1,3 +1,9 @@
+## Support
+
+Please send email if you have any questions.
+
+[📧support-wallet@nayuta.co](mailto:support-wallet@nayuta.co)
+
 ## FAQ
 
 ### Export Debug Logs
