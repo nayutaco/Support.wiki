@@ -1,5 +1,10 @@
 # Release Note (Android)
 
+## v0.3.0
+
+* Increased the wallet limit to 2,000,000 sats
+* The limit on the amount that can be deposited in a single transaction has been removed
+
 ## v0.2.1
 
 * Fix the bug about scanning LNURL Pay QR code
