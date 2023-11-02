@@ -1,5 +1,9 @@
 # Release Note (Android)
 
+## v0.4.0
+
+* Update Internal libraries
+
 ## v0.3.0
 
 * Increased the wallet limit to 2,000,000 sats
