@@ -12,3 +12,13 @@ We may need you to send us your debug logs for us to investigate.
 Please follow the steps in the figure to retrieve the log file and send it to [support-wallet@nayuta.co](mailto:support-wallet@nayuta.co).
 
 ![image](https://github.com/nayutaco/Support/assets/27330059/6a4bb293-a56a-4066-b607-aa1cb0ca0159)
+
+### Can I send and receive Lightning Network now?
+
+You need a channel to use Lightning Network.
+See "[How to start](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Channel-Open)"
+
+If you press and hold the card on the Home screen, Sendable and Receivable will be displayed.  
+If both are zero, there is no channel.
+
+![image](https://github.com/nayutaco/Support/assets/27330059/ccdc2a20-3ade-4c4d-a680-23b432009f70)
