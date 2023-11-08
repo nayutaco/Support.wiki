@@ -22,6 +22,7 @@ If you press and hold the card on the Home screen, Sendable and Receivable will 
 
 ![image](https://github.com/nayutaco/Support/assets/27330059/fbf7e56f-9d7a-41f6-afe0-fd137b55f451)
 
-If both are zero, there is no channel.
+If both are zero, there is no channel.  
+A [refund](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Refund) may be possible.
 
 ![image](https://github.com/nayutaco/Support/assets/27330059/ccdc2a20-3ade-4c4d-a680-23b432009f70)
