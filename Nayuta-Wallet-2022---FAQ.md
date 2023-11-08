@@ -24,7 +24,7 @@ If you press and hold the card on the Home screen, Sendable and Receivable will 
 
 ![image](https://github.com/nayutaco/Support/assets/27330059/fbf7e56f-9d7a-41f6-afe0-fd137b55f451)
 
-### I have zero Receivable and Sendable
+### I have zero Sendable and zero Receivable 
 
 If Sendable and Receivable are zero, there is no channel. If you can't figure out why the channel disappeared, please contact [support](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022---FAQ#support).  
 A [refund](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Refund) may be possible.
