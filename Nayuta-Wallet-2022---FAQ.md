@@ -4,6 +4,8 @@ Please send email if you have any questions.
 
 [📧support-wallet@nayuta.co](mailto:support-wallet@nayuta.co)
 
+![image](https://github.com/nayutaco/Support/assets/27330059/52d9a962-c3ed-4c30-a37b-4419b663162a)
+
 ## FAQ
 
 ### Export Debug Logs
