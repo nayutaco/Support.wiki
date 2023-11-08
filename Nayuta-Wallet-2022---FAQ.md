@@ -18,7 +18,10 @@ Please follow the steps in the figure to retrieve the log file and send it to [s
 You need a channel to use Lightning Network.
 See "[How to start](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Channel-Open)"
 
-If you press and hold the card on the Home screen, Sendable and Receivable will be displayed.  
+If you press and hold the card on the Home screen, Sendable and Receivable will be displayed.
+
+![image](https://github.com/nayutaco/Support/assets/27330059/fbf7e56f-9d7a-41f6-afe0-fd137b55f451)
+
 If both are zero, there is no channel.
 
 ![image](https://github.com/nayutaco/Support/assets/27330059/ccdc2a20-3ade-4c4d-a680-23b432009f70)
