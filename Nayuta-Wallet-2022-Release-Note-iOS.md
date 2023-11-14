@@ -1,5 +1,10 @@
 # Release Note (iOS)
 
+## v1.3.0
+
+* Update Libraries & LND
+* Tutorials can now be viewed from the Settings screen
+
 ## v1.2.0
 
 * Increased the wallet limit to 2,000,000 sats
