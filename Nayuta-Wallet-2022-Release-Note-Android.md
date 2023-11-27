@@ -1,5 +1,10 @@
 # Release Note (Android)
 
+## v0.5.0
+
+* Update LND
+* Tutorials can now be viewed from the Settings screen
+
 ## v0.4.0
 
 * Update Internal libraries
