@@ -1,12 +1,12 @@
 # Android
 
-## [v0.3.0](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Release-Note-Android#v030)～
+## v0.5.0
 
 * wallet limit : 2,000,000 sats
 
 # iOS
 
-## v1.3.0～
+## v1.3.0
 
 The following features are not yet implemented compared to the Android v0.5.0.
 
