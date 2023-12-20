@@ -6,7 +6,7 @@
 
 # iOS
 
-## v0.1.0～
+## v1.3.0～
 
 The following features are not yet implemented compared to the Android v0.5.0.
 
