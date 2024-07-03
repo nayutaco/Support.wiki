@@ -1,9 +1,16 @@
 # Release Note (Android)
 
+## v0.6.0
+
+* Remove "Receive via Bitcoin address" menu
+
 ## v0.5.0
 
 * Update LND
 * Tutorials can now be viewed from the Settings screen
+
+<details>
+<summary>Older releases</summary>
 
 ## v0.4.0
 
@@ -35,9 +42,6 @@
 
 * Application icon updated.
 * Lapps: [THNDR](https://www.thndr.games/) games added
-
-<details>
-<summary>Older releases</summary>
 
 ## v0.1.7
 
