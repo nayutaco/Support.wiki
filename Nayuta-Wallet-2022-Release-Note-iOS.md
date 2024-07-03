@@ -1,5 +1,9 @@
 # Release Note (iOS)
 
+## v1.4.0
+
+* Remove "Receive via Bitcoin address" menu
+
 ## v1.3.0
 
 * Update Libraries & LND
