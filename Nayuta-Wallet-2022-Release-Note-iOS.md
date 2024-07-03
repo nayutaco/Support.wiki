@@ -9,6 +9,9 @@
 * Update Libraries & LND
 * Tutorials can now be viewed from the Settings screen
 
+<details>
+<summary>Older releases</summary>
+
 ## v1.2.0
 
 * Increased the wallet limit to 2,000,000 sats
@@ -41,3 +44,5 @@
   * Lapps and linking with other apps
   * Prohibit screenshots
   * Notifications that have not been activated for a long period of time
+
+</details>
