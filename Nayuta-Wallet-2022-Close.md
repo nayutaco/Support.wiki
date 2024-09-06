@@ -1,6 +1,7 @@
 # Channel Close
 
 It is **highly recommended** to have a near-zero balance before closing a channel.  
+(It's difficult to completely eliminate this due to fees.)  
 If you do not, your balance will be refunded as on-chain Bitcoin. Due to fees, your balance may be reduced or may not be refundable due to Bitcoin specifications.
 
 # Close All Channels
