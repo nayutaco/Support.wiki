@@ -1,12 +1,12 @@
 # Channel Close
 
-It is strongly recommended that you clear your balance to zero before closing the channel.  
+It is strongly recommended that you clear your balance to zero before closing the channels.  
 If you do not, your balance will be refunded as on-chain Bitcoin. Due to fees, your balance may be reduced or may not be refundable due to Bitcoin specifications.
 
 # Close All Channels
 
 Close all channels that this wallet has.  
-If you have any remaining balance, please transfer it to another LN wallet if possible. If you do not, you may not be able to withdraw the remaining balance when you close the channel.
+If you have any remaining balance, please transfer it to another LN wallet if possible. If you do not, you may not be able to withdraw the remaining balance when you close the channels.
 
 ![image](https://github.com/user-attachments/assets/ed31452f-ff3e-4102-9a4c-0dbde1a5d561)
 
