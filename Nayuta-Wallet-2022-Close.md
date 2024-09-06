@@ -1,6 +1,6 @@
 # Channel Close
 
-It is strongly recommended that you clear your balance to zero before closing the channels.  
+It is **highly recommended** to have a near-zero balance before closing a channel.  
 If you do not, your balance will be refunded as on-chain Bitcoin. Due to fees, your balance may be reduced or may not be refundable due to Bitcoin specifications.
 
 # Close All Channels
@@ -14,77 +14,3 @@ If you have any remaining balance, please transfer it to another LN wallet if po
 
 If you close channels while having balances, you may be able to get a refund in on-chain Bitcoin.  
 Please see this page for more information: [refund](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Refund)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
