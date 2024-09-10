@@ -1,3 +1,5 @@
+**Nayuta Wallet**
+
   * [Channel Close](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Close)
   * [Payment](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Payment)
     * [Refund](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Refund)
