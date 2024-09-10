@@ -10,6 +10,8 @@ If you do not, your balance will be refunded as on-chain Bitcoin. Due to fees, y
 Close all channels that this wallet has.  
 If you have any remaining balance, please transfer it to another LN wallet if possible. If you do not, you may not be able to withdraw the remaining balance when you close the channels.
 
+> Menu > Detail Settings > Close All Channels
+
 ![image](https://github.com/user-attachments/assets/ed31452f-ff3e-4102-9a4c-0dbde1a5d561)
 
 ## Refund
