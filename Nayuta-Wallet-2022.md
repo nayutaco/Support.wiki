@@ -24,7 +24,7 @@ Please send email if you have any questions.
 
 ## Menu
 
-  * [Channel Close](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Close)
+  * [Channel Close](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Close) ([日本語](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Close-(ja)))
   * [Payment](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Payment)
     * [Refund](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Refund)
   * [Backup/Restore](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Backup-and-Restore)
