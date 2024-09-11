@@ -18,3 +18,13 @@ If you have any remaining balance, please transfer it to another LN wallet if po
 
 If you close channels while having balances, you may be able to get a refund in on-chain Bitcoin.  
 Please see this page for more information: [Refund](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Refund)
+
+## Support
+
+### Support Email
+
+[📧support-wallet@nayuta.co](mailto:support-wallet@nayuta.co)
+
+### Telegram Group
+
+<a href="https://t.me/joinchat/RLA7bZwys9GI9-o_"><img src="https://user-images.githubusercontent.com/27330059/236670825-0d650635-63ac-4e19-b33f-75cb167537a5.png" width="48px"></a>
