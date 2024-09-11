@@ -1,5 +1,7 @@
 # Channel Close
 
+Please be sure to close the channel before uninstalling the wallet app.
+
 It is **highly recommended** to have a near-zero balance before closing a channel.  
 (It's difficult to completely eliminate this due to fees.)  
 
