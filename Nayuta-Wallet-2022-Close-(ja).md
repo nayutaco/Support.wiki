@@ -19,3 +19,8 @@
 
 残高がある状態でチャネルを閉じると、オンチェーンビットコインで払い戻しを受けられる可能性があります。  
 詳細については、こちらのページをご覧ください：[Refund](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Refund)
+
+## サポート
+
+* [support-wallet@nayuta.co](mailto:support-wallet@nayuta.co)
+* [Telegram](https://t.me/joinchat/Gbq0me3wijm-fLvO)
