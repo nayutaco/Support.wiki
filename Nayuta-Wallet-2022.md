@@ -22,6 +22,10 @@ Please send email if you have any questions.
 
 <a href="https://t.me/joinchat/RLA7bZwys9GI9-o_"><img src="https://user-images.githubusercontent.com/27330059/236670825-0d650635-63ac-4e19-b33f-75cb167537a5.png" width="48px"></a>
 
+Beware of scammers!  
+If you post a question in chat, scammers may try to DM you and ask for your passphrase.  
+We will never ask for your wallet passphrase.
+
 ## Menu
 
   * [Channel Close](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Close) ([日本語](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Close-(ja)))
