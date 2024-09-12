@@ -24,6 +24,7 @@ Please send email if you have any questions.
 
 Beware of scammers!  
 If you post a question in chat, scammers may try to DM you and ask for your passphrase.  
+(They will likely use a fake account with an administrator icon.)  
 We will never ask for your wallet passphrase.
 
 ## Menu
