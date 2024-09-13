@@ -1,6 +1,6 @@
 # Release Note (iOS)
 
-## 1.5.0
+## v1.5.0
 
 * Nayuta Wallet is sunsetting.
 
