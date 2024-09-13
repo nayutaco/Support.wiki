@@ -1,16 +1,20 @@
 # Release Note (Android)
 
+## v0.7.0 (underconstruction)
+
+* Nayuta Wallet is sunsetting.
+
 ## v0.6.0
 
 * Remove "Receive via Bitcoin address" menu
 
+<details>
+<summary>Older releases</summary>
 ## v0.5.0
 
 * Update LND
 * Tutorials can now be viewed from the Settings screen
 
-<details>
-<summary>Older releases</summary>
 
 ## v0.4.0
 
