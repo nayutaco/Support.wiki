@@ -1,16 +1,20 @@
 # Release Note (iOS)
 
+## 1.5.0 (underconstruction)
+
+* Nayuta Wallet is sunsetting.
+
 ## v1.4.0
 
 * Remove "Receive via Bitcoin address" menu
+
+<details>
+<summary>Older releases</summary>
 
 ## v1.3.0
 
 * Update Libraries & LND
 * Tutorials can now be viewed from the Settings screen
-
-<details>
-<summary>Older releases</summary>
 
 ## v1.2.0
 
