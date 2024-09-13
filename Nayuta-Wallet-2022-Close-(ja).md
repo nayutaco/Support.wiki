@@ -26,3 +26,4 @@
 
 * [support-wallet@nayuta.co](mailto:support-wallet@nayuta.co)
 * [Telegram日本語グループ](https://t.me/joinchat/Gbq0me3wijm-fLvO)
+  * スキャマーにご注意ください！
