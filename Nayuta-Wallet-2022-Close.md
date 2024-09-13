@@ -25,3 +25,4 @@ Please see this page for more information: [Refund](https://github.com/nayutaco/
 
 * [support-wallet@nayuta.co](mailto:support-wallet@nayuta.co)
 * [Telegram](https://t.me/joinchat/RLA7bZwys9GI9-o_)
+  * Beware of scammers!
