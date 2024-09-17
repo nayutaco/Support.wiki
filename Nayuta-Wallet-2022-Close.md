@@ -1,3 +1,8 @@
+# **Important Notice**
+
+Nayuta Wallet service will be suspended after Dec 13, 2024.  
+For more information, please refer to [Medium](https://medium.com/nayuta-en/announcement-of-nayuta-inc-closure-d08b17c73dd8), [X](https://x.com/Nayuta_en/status/1834487532467486920).
+
 # Channel Close
 
 Please be sure to close the channel before uninstalling the wallet app.
