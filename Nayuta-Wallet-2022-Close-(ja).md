@@ -1,6 +1,6 @@
 # 重要なお知らせ
 
-Nayuta Walletサービスを2024年12月13日以降に停止します。
+Nayuta Walletサービスを2024年12月13日以降に停止します。  
 詳しくはNayutaの[Medium](https://medium.com/nayuta-inc/contents-f9161192904a-nayuta-f9161192904a)、[X](https://x.com/NayutaKurimotoJ/status/1834456625232707848)などをご参照ください。
 
 # チャネルクローズ
