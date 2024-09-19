@@ -3,6 +3,7 @@
 ## v1.5.0
 
 * Nayuta Wallet is sunsetting.
+* If your wallet balance is 0 sats, the channels will be automatically closed.
 
 ## v1.4.0
 
