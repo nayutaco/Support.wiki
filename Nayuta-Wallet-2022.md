@@ -27,7 +27,9 @@ Please send email if you have any questions.
 
 ### Community
 
-<a href="https://t.me/joinchat/RLA7bZwys9GI9-o_"><img src="https://user-images.githubusercontent.com/27330059/236670825-0d650635-63ac-4e19-b33f-75cb167537a5.png" width="48px"></a>
+Nayuta Wallet > Support > <img src="https://user-images.githubusercontent.com/27330059/236670825-0d650635-63ac-4e19-b33f-75cb167537a5.png" width="16px">
+
+![image](https://github.com/user-attachments/assets/4c4a70dd-1d4b-4775-b50c-cab3a29e61c4)
 
 Beware of scammers!  
 If you post a question in chat, scammers may try to DM you and ask for your passphrase.  
