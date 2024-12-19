@@ -7,7 +7,8 @@ For more information, please refer to [Medium](https://medium.com/nayuta-en/anno
 
 Please be sure to close the channel before uninstalling the wallet app.
 
-Since the service has terminated, the channel is being closed by the LSP server.
+Since the service has terminated, the channel is being closed by the LSP server.  
+Refunds in Bitcoin may be possible.
 
 ## Refund
 
