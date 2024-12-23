@@ -2,7 +2,7 @@
 
 ## Important Notice
 
-Nayuta Wallet service will be suspended after **Dec 13, 2024**.  
+Nayuta Wallet service has been terminated.  
 For more information, please refer to [Medium](https://medium.com/nayuta-en/announcement-of-nayuta-inc-closure-d08b17c73dd8)([日本語](https://medium.com/nayuta-inc/contents-f9161192904a-nayuta-f9161192904a)), [X](https://x.com/Nayuta_en/status/1834487532467486920).
 
 * [Channel Close](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Close) ([日本語](https://github.com/nayutaco/Support/wiki/Nayuta-Wallet-2022-Close-(ja)))
