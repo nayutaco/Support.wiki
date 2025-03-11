@@ -1,6 +1,4 @@
-**Nayuta Wallet** is a Bitcoin Lightning Network compatible wallet.
-
-## Important Notice
+# Important Notice
 
 Nayuta Wallet service had been terminated.  
 For more information, please refer to [Medium](https://medium.com/nayuta-en/announcement-of-nayuta-inc-closure-d08b17c73dd8)([日本語](https://medium.com/nayuta-inc/contents-f9161192904a-nayuta-f9161192904a)), [X](https://x.com/Nayuta_en/status/1834487532467486920).
